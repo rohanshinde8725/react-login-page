@@ -12,7 +12,7 @@ export default function Navbar({ user, onLogout }) {
         </div>
         <button
           onClick={onLogout}
-          className="bg-red-500 hover:bg-red-600 px-3 py-1.5 rounded-lg text-sm transition"
+          className="bg-red-500 hover:bg-white hover:text-black cursor-pointer px-3 py-1.5 rounded-lg text-sm transition"
         >
           Logout
         </button>

@@ -1,5 +1,5 @@
 export const mockLogin = async (username, password) => {
-  if (username === "rohan" && password === "12345") {
+  if (username === "admin@me.com" && password === "12345") {
     const fakeToken = btoa(
       JSON.stringify({
         name: "Rohan Shinde",
